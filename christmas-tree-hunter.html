@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Tree Hunter</title>
+    <style>
+        :root {
+            --primary: #1f5130;
+            --secondary: #b8312f;
+            --dark: #212529;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+        }
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        h1 { margin: 0; font-size: 2.3rem; }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .feature {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+        }
+        a { color: var(--primary); }
+        footer { text-align: center; margin-top: 3rem; padding: 1rem; color: #666; }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Christmas Tree Hunter</h1>
+        <p>Find, check and cut a national forest Christmas tree</p>
+    </header>
+
+    <div class="feature">
+        <h2>About the App</h2>
+        <p>Christmas Tree Hunter helps you cut your own Christmas tree in a national forest with a permit. See this season's rules in plain English, check on the map whether you're somewhere cutting is allowed, and point your camera at the trees to see their species and whether your permit allows them. It works with no cell signal.</p>
+        <p>The first areas are in Colorado: the Granby area (Arapaho &amp; Roosevelt National Forests, Sulphur Ranger District) and the Keystone and Peru Creek area (White River National Forest, Dillon Ranger District).</p>
+    </div>
+
+    <div class="feature">
+        <h2>Help and Questions</h2>
+        <ul>
+            <li><strong>Permits:</strong> the app doesn't sell permits. Buy yours on Recreation.gov (the Rules tab links to the right page) or from the ranger district.</li>
+            <li><strong>Guidance only:</strong> your permit and the forest's rules are what count. If the app and your permit disagree, follow your permit.</li>
+            <li><strong>Species:</strong> the scanner's species are estimates. Walk around a tree slowly to firm up the guess, and check the needles yourself on look-alikes such as spruce and fir.</li>
+            <li><strong>Location:</strong> GPS can be 30 ft or more off under trees, so the app says "not sure" near a road or a closed area rather than guessing.</li>
+            <li><strong>No signal:</strong> the rules, closed areas, roads and trails, and the species model are built into the app, and GPS works without a signal. The Apple Maps background underneath needs a connection, so look over the area on the map before you leave.</li>
+        </ul>
+    </div>
+
+    <div class="feature">
+        <h2>Not an Official App</h2>
+        <p>Christmas Tree Hunter isn't made by or affiliated with the USDA Forest Service or Recreation.gov.</p>
+    </div>
+
+    <div class="feature">
+        <h2>Contact</h2>
+        <p>Found a bug, or did the app get a rule or a tree wrong? Email <a href="mailto:dreamseekios@gmail.com">dreamseekios@gmail.com</a> with your device, iOS version and, if you can, a photo.</p>
+        <p><a href="christmas-tree-hunter-privacy.html">Privacy Policy</a></p>
+    </div>
+</body>
+</html>
