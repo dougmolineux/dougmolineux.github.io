@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birk Crag</title>
+    <style>
+        :root {
+            --primary: #1f5f7a;
+            --secondary: #3f8f6b;
+            --dark: #212529;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+        }
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        h1 { margin: 0; font-size: 2.3rem; }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .feature {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+        }
+        a { color: var(--primary); }
+        footer { text-align: center; margin-top: 3rem; padding: 1rem; color: #666; }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Birk Crag</h1>
+        <p>Point your iPhone at the skyline and see the peaks named</p>
+    </header>
+
+    <div class="feature">
+        <h2>About the App</h2>
+        <p>Birk Crag labels the named peaks in front of you, live on the camera view, with each name, height and distance pinned to its summit. It uses your location, compass and the phone's motion sensors, and the peak database is built into the app, so it works with no signal.</p>
+        <p>Coverage so far: every named peak in England, Scotland, Wales and Northern Ireland, plus Colorado, Wyoming, Utah and New Mexico (around 30,000 summits). More US states are being added, with the aim of covering every peak in the USA and UK.</p>
+    </div>
+
+    <div class="feature">
+        <h2>Help and Questions</h2>
+        <ul>
+            <li><strong>Labels in the wrong place:</strong> stand still with the phone upright, not pointed at the floor or used in a moving car. If the compass warning appears, wave the phone in a figure of eight. If labels are still a little off, tap a highlighted peak and use the Align button, or adjust the nudges in Settings.</li>
+            <li><strong>No labels:</strong> the app needs Camera and Location (Settings &gt; Birk Crag), a GPS fix, and a covered area. Outdoors, give it a few seconds. Lower Minimum prominence in Settings to show smaller hills.</li>
+            <li><strong>A peak is missing or has the wrong height:</strong> the data comes from OpenStreetMap, Andrew Kirmse's prominence survey and SRTM terrain heights, so a few small hills are missing and some heights can be a few metres out. Tell me which one and I will look.</li>
+            <li><strong>Hidden peaks:</strong> peaks behind a nearer ridge are filtered out. The filter is approximate, and you can turn it off in Settings (Hide peaks behind nearer hills).</li>
+            <li><strong>Searching:</strong> use the search button to find a peak by name and have it highlighted when you point at it.</li>
+            <li><strong>Version:</strong> Settings &gt; About shows the version and build number.</li>
+        </ul>
+    </div>
+
+    <div class="feature">
+        <h2>A Guide, Not a Navigation Aid</h2>
+        <p>Birk Crag is for fun and curiosity. Don't use it for route finding or safety decisions in the mountains: carry a map and compass, and check the weather.</p>
+    </div>
+
+    <div class="feature">
+        <h2>Contact</h2>
+        <p>Found a bug, or did a label land on the wrong summit? Email <a href="mailto:dreamseekios@gmail.com">dreamseekios@gmail.com</a> with your iPhone model, iOS version, roughly where you were and, if you can, a screenshot.</p>
+        <p><a href="birk-crag-privacy.html">Privacy Policy</a></p>
+    </div>
+</body>
+</html>
