@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mol Studios</title>
+    <meta name="description" content="Mol Studios: small, independent iPhone apps and games by Doug Molineux.">
+    <style>
+        :root {
+            --bg: #f6f5f2;
+            --card: #ffffff;
+            --ink: #1d1f24;
+            --muted: #5f6470;
+            --line: #e3e1dc;
+            --accent: #2b3a67;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #15171b;
+                --card: #1f2228;
+                --ink: #eceef2;
+                --muted: #a0a6b2;
+                --line: #2e323a;
+                --accent: #9db0ee;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.55;
+            color: var(--ink);
+            background: var(--bg);
+        }
+        main { max-width: 880px; margin: 0 auto; padding: 56px 20px 40px; }
+        header { margin-bottom: 40px; }
+        h1 { font-size: 2.6rem; letter-spacing: -0.02em; margin: 0 0 8px; }
+        .lede { font-size: 1.15rem; color: var(--muted); margin: 0; max-width: 560px; }
+        h2 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--muted);
+            margin: 48px 0 16px;
+        }
+        .apps {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 16px;
+        }
+        .app {
+            display: flex;
+            gap: 14px;
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 16px;
+        }
+        .app img {
+            width: 64px;
+            height: 64px;
+            border-radius: 22.5%;
+            flex: none;
+            border: 1px solid var(--line);
+        }
+        .app h3 { margin: 0; font-size: 1.05rem; }
+        .app p { margin: 2px 0 10px; color: var(--muted); font-size: 0.93rem; }
+        .links { display: flex; gap: 14px; font-size: 0.9rem; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .store { font-weight: 600; }
+        .social { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+        .social a {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            background: var(--card);
+            color: var(--ink);
+            font-size: 0.95rem;
+        }
+        .social a:hover { border-color: var(--accent); text-decoration: none; }
+        .social span { color: var(--muted); }
+        footer {
+            margin-top: 56px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            main { padding-top: 36px; }
+            h1 { font-size: 2.1rem; }
+        }
+    </style>
+</head>
+<body>
+<main>
+    <header>
+        <h1>Mol Studios</h1>
+        <p class="lede">Small, independent iPhone apps and games, made by one developer, <a href="../">Doug Molineux</a>.</p>
+    </header>
+
+    <h2>Apps</h2>
+    <div class="apps">
+        <div class="app">
+            <img src="icons/chronicle-compass.png" alt="">
+            <div>
+                <h3>Chronicle Compass</h3>
+                <p>Visit real historical sites near you, take photos and earn your place in history.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6747997313">App Store</a>
+                    <a href="../chronicle-compass/">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/dreamseek.png" alt="">
+            <div>
+                <h3>Dreamseek</h3>
+                <p>A private dream journal that helps you understand what you dream.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6745529400">App Store</a>
+                    <a href="../dreamseek.html">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/hn-lens.png" alt="">
+            <div>
+                <h3>HN Lens</h3>
+                <p>Short AI summaries of Hacker News stories and their comment threads.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6758169588">App Store</a>
+                    <a href="../hn-lens.html">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/moviescan.png" alt="">
+            <div>
+                <h3>MovieScan</h3>
+                <p>Point your camera at a shelf of movies and see what's worth watching.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6747051013">App Store</a>
+                    <a href="../moviescan.html">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/three-lions.png" alt="">
+            <div>
+                <h3>Three Lions</h3>
+                <p>Coach England through a World Cup run, shouting instructions from the touchline.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6759995531">App Store</a>
+                    <a href="../three-lions/app-store-support.html">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/uk-radio-catcher.png" alt="">
+            <div>
+                <h3>UK Radio Catcher</h3>
+                <p>British radio stations on your iPhone and in CarPlay, with a radio alarm clock.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6785978047">App Store</a>
+                    <a href="../uk-radio-catcher/">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/weasel-space.png" alt="">
+            <div>
+                <h3>Weasel Space Industries</h3>
+                <p>A calm space cargo game. Load ships, launch them and grow across ten star systems.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6832412410">App Store</a>
+                    <a href="../weasel-space.html">Support</a>
+                </div>
+            </div>
+        </div>
+        <div class="app">
+            <img src="icons/christmas-tree-hunter.png" alt="">
+            <div>
+                <h3>Christmas Tree Hunter</h3>
+                <p>Find, check and cut your own national forest Christmas tree.</p>
+                <div class="links">
+                    <a class="store" href="https://apps.apple.com/app/id6839734483">App Store</a>
+                    <a href="../christmas-tree-hunter.html">Support</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Follow along</h2>
+    <ul class="social">
+        <li><a href="https://x.com/molstudios">X <span>@molstudios</span></a></li>
+        <li><a href="https://bsky.app/profile/molstudios.bsky.social">Bluesky <span>@molstudios.bsky.social</span></a></li>
+        <li><a href="https://www.tiktok.com/@mol.studios">TikTok <span>@mol.studios</span></a></li>
+        <li><a href="https://www.youtube.com/@molstudiosapps">YouTube <span>@molstudiosapps</span></a></li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Questions, bugs or ideas: <a href="mailto:dreamseekios@gmail.com">dreamseekios@gmail.com</a></p>
+
+    <footer>&copy; 2026 Doug Molineux</footer>
+</main>
+</body>
+</html>
