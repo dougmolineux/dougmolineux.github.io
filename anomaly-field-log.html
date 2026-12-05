@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anomaly Field Log</title>
+    <style>
+        :root {
+            --primary: #3d2f6b;
+            --secondary: #7a5fc0;
+            --dark: #212529;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+        }
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        h1 { margin: 0; font-size: 2.3rem; }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+        .feature {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+        }
+        a { color: var(--primary); }
+        footer { text-align: center; margin-top: 3rem; padding: 1rem; color: #666; }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Anomaly Field Log</h1>
+        <p>A sensor journal for paranormal investigation</p>
+    </header>
+
+    <div class="feature">
+        <h2>About the App</h2>
+        <p>Anomaly Field Log is a free iPhone journal for paranormal investigators. It records what your phone's sensors actually measure (sound, magnetic field, motion, air pressure, and an optional Bluetooth environmental sensor), records audio, and keeps a timeline you can review and export. Every item is labeled as <em>Measured</em>, <em>Automated guess</em>, <em>AI-generated</em> or <em>You</em>.</p>
+        <p>The app does not detect ghosts, spirits or anything supernatural. It logs measurements and lets you decide what they mean. AI captions are entertainment and are always labeled as AI-generated.</p>
+    </div>
+
+    <div class="feature">
+        <h2>Help and Questions</h2>
+        <ul>
+            <li><strong>It won't start an investigation:</strong> the microphone is the core record, so the app needs Microphone access. Turn it on in <em>Settings &gt; Anomaly Field Log</em>. Camera, Location, Speech Recognition, Motion and Bluetooth are optional and only affect the features that use them.</li>
+            <li><strong>Overnight investigations:</strong> keep the phone plugged in, put it somewhere it won't be knocked, and leave the app open. The app warns you if the phone gets warm or storage runs low.</li>
+            <li><strong>Too many or too few events:</strong> change the sensitivity when you start an investigation, or set the default in Settings. Phones pick up their own movement, so lay the phone on a steady surface.</li>
+            <li><strong>No pressure reading:</strong> not every phone has a barometer. The pressure graph is hidden when the phone has none.</li>
+            <li><strong>No speech transcripts or AI captions:</strong> Speech needs iOS 27 and downloads Apple's language model the first time you use it. AI captions need Apple Intelligence turned on and supported on your iPhone.</li>
+            <li><strong>Room scan and room watch:</strong> these need an iPhone with a LiDAR scanner (the Pro models). For room watch, prop the phone up and keep it still; it relearns the room if it is moved.</li>
+            <li><strong>Bluetooth sensors:</strong> turn on Bluetooth for the app in <em>Settings &gt; Anomaly Field Log</em>, keep the sensor close and switched on, and choose it from the sensor list on the live screen.</li>
+            <li><strong>Exporting:</strong> the Share menu on an investigation builds a zip (investigation.json, sensors.csv, audio, photos and room scans) or a timeline picture. Nothing leaves your phone unless you pick a destination in the share sheet.</li>
+            <li><strong>Deleting an investigation</strong> removes its audio, photos, video and data from your phone.</li>
+            <li><strong>Version:</strong> the version and build number are shown in Settings.</li>
+        </ul>
+    </div>
+
+    <div class="feature">
+        <h2>Works On</h2>
+        <p>iPhone and iPad running iOS 27 or later, in portrait and landscape, including iPhone Air and iPhone Duo. Room scan and room watch need a LiDAR iPhone or iPad.</p>
+    </div>
+
+    <div class="feature">
+        <h2>Contact</h2>
+        <p>Found a bug or have an idea? Email <a href="mailto:dreamseekios@gmail.com">dreamseekios@gmail.com</a> with your device model, iOS version, what you were doing and, if you can, a screenshot.</p>
+        <p><a href="anomaly-field-log-privacy.html">Privacy Policy</a></p>
+    </div>
+</body>
+</html>
